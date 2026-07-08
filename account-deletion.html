@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MindVault Account Deletion</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                        "card-light": "#ffffff",
+                        "card-dark": "#1c2633",
+                        "text-main-light": "#111418",
+                        "text-main-dark": "#ffffff",
+                        "text-muted-light": "#617289",
+                        "text-muted-dark": "#9ca3af",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark overflow-x-hidden flex flex-col min-h-screen">
+<div class="relative w-full bg-card-light dark:bg-card-dark border-b border-[#f0f2f4] dark:border-gray-800 sticky top-0 z-50">
+<div class="flex items-center justify-between px-4 py-3 max-w-7xl mx-auto w-full md:px-10">
+<div class="flex items-center gap-4 text-text-main-light dark:text-text-main-dark">
+<img src="assets/images/logo.png" alt="MindVault Logo" class="h-8 w-8 object-contain">
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]"><span class="text-text-main-light dark:text-text-main-dark">Mind</span><span class="text-primary">Vault</span></h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="how-it-works.html">How it Works</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="security.html">Security</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">Contact</a>
+</div>
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-primary/90 transition-colors">
+<span class="truncate">Download App</span>
+</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined cursor-pointer">menu</span>
+</div>
+</div>
+</div>
+<main class="flex-grow w-full py-16 md:py-24 px-4 md:px-10">
+<div class="max-w-3xl mx-auto">
+<div class="text-center mb-12">
+<h1 class="text-3xl md:text-5xl font-black text-text-main-light dark:text-text-main-dark mb-6 tracking-tight">
+                    Delete Your MindVault Account
+                </h1>
+<p class="text-lg text-text-muted-light dark:text-text-muted-dark leading-relaxed max-w-2xl mx-auto">
+                    We value your privacy and your right to control your data. If you wish to delete your account, you can do so directly from the mobile application.
+                </p>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-2xl border border-gray-200 dark:border-gray-800 p-8 md:p-10 shadow-sm mb-10">
+<h2 class="text-xl font-bold mb-8 text-text-main-light dark:text-text-main-dark border-b border-gray-100 dark:border-gray-800 pb-4">
+                    Follow these steps in the app:
+                </h2>
+<div class="space-y-8 relative">
+<div class="absolute left-5 top-2 bottom-6 w-0.5 bg-gray-100 dark:bg-gray-800"></div>
+<div class="relative flex items-start gap-6 group">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-lg border-4 border-card-light dark:border-card-dark z-10">
+                            1
+                        </div>
+<div class="pt-1">
+<h3 class="font-bold text-lg mb-1 text-text-main-light dark:text-text-main-dark">Open Settings</h3>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm leading-relaxed">
+                                Launch the MindVault app and tap the gear icon <span class="material-symbols-outlined align-text-bottom text-base">settings</span> located in the bottom navigation bar.
+                            </p>
+</div>
+</div>
+<div class="relative flex items-start gap-6 group">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-lg border-4 border-card-light dark:border-card-dark z-10">
+                            2
+                        </div>
+<div class="pt-1">
+<h3 class="font-bold text-lg mb-1 text-text-main-light dark:text-text-main-dark">Navigate to Account</h3>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm leading-relaxed">
+                                Scroll down to the "General" section and select the <strong>Account &amp; Security</strong> option.
+                            </p>
+</div>
+</div>
+<div class="relative flex items-start gap-6 group">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-lg border-4 border-card-light dark:border-card-dark z-10">
+                            3
+                        </div>
+<div class="pt-1">
+<h3 class="font-bold text-lg mb-1 text-text-main-light dark:text-text-main-dark">Initiate Deletion</h3>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm leading-relaxed">
+                                Scroll to the very bottom of the screen. Tap the red button labeled <strong>Delete Account</strong>.
+                            </p>
+</div>
+</div>
+<div class="relative flex items-start gap-6 group">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-lg border-4 border-card-light dark:border-card-dark z-10">
+                            4
+                        </div>
+<div class="pt-1">
+<h3 class="font-bold text-lg mb-1 text-text-main-light dark:text-text-main-dark">Confirm Action</h3>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm leading-relaxed">
+                                You will be asked to type "DELETE" to confirm. This ensures you don't accidentally wipe your vault.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-red-50 dark:bg-red-950/30 border border-red-100 dark:border-red-900/40 rounded-xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-red-100 dark:bg-red-900/50 flex items-center justify-center text-red-600 dark:text-red-400">
+<span class="material-symbols-outlined text-2xl">warning</span>
+</div>
+<div>
+<h3 class="text-red-900 dark:text-red-200 font-bold text-lg mb-2">Important Warning</h3>
+<p class="text-red-800/80 dark:text-red-300/80 text-sm leading-relaxed">
+                        Deleting your account is <strong>permanent and irreversible</strong>. All your documents, passwords, and secure notes will be immediately wiped from our encrypted servers. 
+                        <br/><br/>
+                        Because MindVault utilizes a zero-knowledge architecture, we do not possess a "master key" to restore your data. Once you confirm deletion, your information is gone forever.
+                    </p>
+</div>
+</div>
+<div class="mt-12 text-center border-t border-gray-200 dark:border-gray-800 pt-8">
+<p class="text-text-muted-light dark:text-text-muted-dark mb-4">
+                    Having trouble or want to export your data first?
+                </p>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 text-sm font-bold hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors" href="privacy-policy.html">
+<span class="material-symbols-outlined text-primary text-xl">download</span>
+                        Export Guide
+                    </a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-card-light dark:bg-card-dark border border-gray-200 dark:border-gray-700 text-sm font-bold hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors" href="contact.html">
+<span class="material-symbols-outlined text-primary text-xl">support_agent</span>
+                        Contact Support
+                    </a>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-card-light dark:bg-card-dark border-t border-gray-200 dark:border-gray-800 pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-4 md:px-10">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+<div class="col-span-2 md:col-span-1 flex flex-col gap-4">
+<div class="flex items-center gap-2 text-text-main-light dark:text-text-main-dark">
+<img src="assets/images/logo.png" alt="MindVault Logo" class="h-8 w-8 object-contain">
+<span class="font-bold text-lg">MindVault</span>
+</div>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark leading-relaxed">
+                        The secure, private second brain for your digital life.
+                    </p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold mb-1">Product</h4>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary transition-colors" href="how-it-works.html">How it Works</a>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary transition-colors" href="use-cases.html">Use Cases</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold mb-1">Company</h4>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary transition-colors" href="index.html#about">About Us</a>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary transition-colors" href="contact.html">Contact</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold mb-1">Legal</h4>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary transition-colors" href="privacy-policy.html">Privacy Policy</a>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary transition-colors" href="terms-of-service.html">Terms of Service</a>
+<a class="text-sm text-text-muted-light dark:text-text-muted-dark hover:text-primary transition-colors" href="security.html">Security</a>
+</div>
+</div>
+<div class="border-t border-gray-200 dark:border-gray-800 pt-8">
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark text-center md:text-left">© 2026 ZasyaOnline Private Limited. All rights reserved.</p>
+</div>
+</div>
+</footer>
+
+</body></html>

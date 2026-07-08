@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MindVault - Use Cases</title>
+<meta content="Discover how MindVault acts as your second brain, organizing your documents, expenses, and life records securely." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#14b8a6", // Teal-500 matching the 'Vault' text
+                        secondary: "#0ea5e9", // Blue-500 matching the 'Brain' glow
+                        "background-light": "#f1f5f9", // Slate-100
+                        "background-dark": "#020617", // Slate-950 (Deep dark blue)
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#0f172a", // Slate-900
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                    boxShadow: {
+                        'glow': '0 0 20px rgba(20, 184, 166, 0.5)',
+                        'glow-blue': '0 0 25px rgba(14, 165, 233, 0.4)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>.text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, #14b8a6, #22d3ee);
+        }
+        .card-hover-effect {
+            transition: all 0.3s ease;
+        }
+        .card-hover-effect:hover {
+            transform: translateY(-5px);
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 font-body antialiased transition-colors duration-300">
+<header class="fixed w-full top-0 z-50 bg-surface-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+<img src="assets/images/logo.png" alt="MindVault Logo" class="h-10 w-10 object-contain">
+<a href="index.html" class="font-bold text-xl tracking-tight text-slate-900 dark:text-white">Mind<span class="text-secondary">Vault</span></a>
+</div>
+<nav class="hidden md:flex space-x-8">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors" href="index.html">Features</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors" href="how-it-works.html">How it Works</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors" href="security.html">Security</a>
+<a class="text-primary font-medium transition-colors" href="use-cases.html">Use Cases</a>
+</nav>
+<div class="hidden md:flex">
+<a class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:bg-slate-800 dark:hover:bg-slate-200 px-5 py-2 rounded-full font-medium transition-colors text-sm" href="#download">
+                        Get the App
+                    </a>
+</div>
+<div class="md:hidden flex items-center">
+<button class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white" type="button" id="mobile-menu-button">
+<span class="material-icons-round">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<header class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-7xl pointer-events-none opacity-40 dark:opacity-20 z-0">
+<div class="absolute top-20 left-20 w-72 h-72 bg-secondary rounded-full filter blur-[100px] mix-blend-multiply dark:mix-blend-screen animate-blob"></div>
+<div class="absolute top-20 right-20 w-72 h-72 bg-primary rounded-full filter blur-[100px] mix-blend-multiply dark:mix-blend-screen animate-blob animation-delay-2000"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 dark:bg-teal-900/30 border border-teal-200 dark:border-teal-800 text-teal-700 dark:text-teal-300 text-sm font-semibold mb-6">
+<span class="material-icons-round text-sm">auto_awesome</span>
+<span>Organize your life securely</span>
+</div>
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6">
+                Use Cases for Your <br class="hidden md:block"/>
+<span class="text-gradient">Second Brain</span>
+</h1>
+<p class="mt-4 max-w-2xl mx-auto text-xl text-slate-600 dark:text-slate-400">
+                MindVault doesn't just store files; it understands them. From expiry reminders to smart data extraction, discover how we handle your life's complexities.
+            </p>
+</div>
+</header>
+<section class="relative z-10 py-12 pb-24">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group relative bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 card-hover-effect hover:shadow-xl hover:border-primary/50 dark:hover:border-primary/50 overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons-round text-8xl text-primary transform rotate-12">badge</span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center mb-6 text-blue-600 dark:text-blue-400">
+<span class="material-icons-round text-3xl">badge</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Identity Documents</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow">
+                        Securely store Passports, Driver's Licenses, and National IDs. Never worry about losing them while traveling.
+                    </p>
+<div class="pt-6 border-t border-slate-100 dark:border-slate-800/50 mt-auto">
+<p class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3">Smart Features</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-primary text-base mt-0.5">check_circle</span>
+<span>Auto-extracts Expiry Date &amp; ID Numbers</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-primary text-base mt-0.5">notifications_active</span>
+<span>Reminders 30 days before expiration</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-primary text-base mt-0.5">verified_user</span>
+<span>AES-256 Encrypted Storage</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="group relative bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 card-hover-effect hover:shadow-xl hover:border-primary/50 dark:hover:border-primary/50 overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons-round text-8xl text-emerald-500 transform -rotate-12">receipt_long</span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center mb-6 text-emerald-600 dark:text-emerald-400">
+<span class="material-icons-round text-3xl">receipt_long</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Bills &amp; Expenses</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow">
+                        Keep utility bills, receipts, and tax documents organized. Perfect for warranty claims and tax season.
+                    </p>
+<div class="pt-6 border-t border-slate-100 dark:border-slate-800/50 mt-auto">
+<p class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3">Smart Features</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-emerald-500 text-base mt-0.5">analytics</span>
+<span>Extracts Total Amount &amp; Due Date</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-emerald-500 text-base mt-0.5">calendar_month</span>
+<span>Monthly payment reminders</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-emerald-500 text-base mt-0.5">category</span>
+<span>Auto-categorization for budgeting</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="group relative bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 card-hover-effect hover:shadow-xl hover:border-primary/50 dark:hover:border-primary/50 overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons-round text-8xl text-purple-500 transform rotate-6">credit_card</span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center mb-6 text-purple-600 dark:text-purple-400">
+<span class="material-icons-round text-3xl">credit_card</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Financial Assets</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow">
+                        A secure vault for credit card details, bank account numbers, and insurance policies.
+                    </p>
+<div class="pt-6 border-t border-slate-100 dark:border-slate-800/50 mt-auto">
+<p class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3">Smart Features</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-purple-500 text-base mt-0.5">visibility_off</span>
+<span>PCI-DSS compliant masking</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-purple-500 text-base mt-0.5">content_copy</span>
+<span>One-tap copy for card numbers</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-purple-500 text-base mt-0.5">call</span>
+<span>Emergency hotline numbers saved</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="group relative bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 card-hover-effect hover:shadow-xl hover:border-primary/50 dark:hover:border-primary/50 overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons-round text-8xl text-rose-500 transform -rotate-6">monitor_heart</span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-rose-100 dark:bg-rose-900/30 flex items-center justify-center mb-6 text-rose-600 dark:text-rose-400">
+<span class="material-icons-round text-3xl">monitor_heart</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Health Reports</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow">
+                        Your medical history in your pocket. Prescriptions, lab results, and vaccination records.
+                    </p>
+<div class="pt-6 border-t border-slate-100 dark:border-slate-800/50 mt-auto">
+<p class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3">Smart Features</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-rose-500 text-base mt-0.5">search</span>
+<span>OCR Searchable Medical Terms</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-rose-500 text-base mt-0.5">share</span>
+<span>Secure sharing link for doctors</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-rose-500 text-base mt-0.5">medication</span>
+<span>Prescription refill reminders</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="group relative bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 card-hover-effect hover:shadow-xl hover:border-primary/50 dark:hover:border-primary/50 overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons-round text-8xl text-amber-500 transform rotate-3">school</span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center mb-6 text-amber-600 dark:text-amber-400">
+<span class="material-icons-round text-3xl">school</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Education Records</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow">
+                        Diplomas, certificates, and transcripts. Essential for job applications and visa processes.
+                    </p>
+<div class="pt-6 border-t border-slate-100 dark:border-slate-800/50 mt-auto">
+<p class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3">Smart Features</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-amber-500 text-base mt-0.5">verified</span>
+<span>Verify authenticity markers</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-amber-500 text-base mt-0.5">folder_zip</span>
+<span>One-click bundle for applications</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="group relative bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 card-hover-effect hover:shadow-xl hover:border-primary/50 dark:hover:border-primary/50 overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons-round text-8xl text-indigo-500 transform -rotate-2">commute</span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center mb-6 text-indigo-600 dark:text-indigo-400">
+<span class="material-icons-round text-3xl">commute</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Vehicle &amp; Travel</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow">
+                        Vehicle registration, insurance papers, flight tickets, and hotel bookings.
+                    </p>
+<div class="pt-6 border-t border-slate-100 dark:border-slate-800/50 mt-auto">
+<p class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3">Smart Features</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-indigo-500 text-base mt-0.5">timer</span>
+<span>Insurance expiry countdown</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-indigo-500 text-base mt-0.5">map</span>
+<span>Offline access for travel docs</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-300">
+<span class="material-icons-round text-indigo-500 text-base mt-0.5">car_repair</span>
+<span>Maintenance log tracking</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+<div class="mb-10 lg:mb-0">
+<h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-6">
+                        More than just storage. <br/> It's <span class="text-primary">Intelligence.</span>
+</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 mb-8">
+                        Every document you add to MindVault is processed locally on your device. We extract key information to turn static images into actionable data.
+                    </p>
+<div class="space-y-6">
+<div class="flex items-start">
+<div class="flex-shrink-0 h-12 w-12 flex items-center justify-center rounded-lg bg-primary text-white shadow-lg shadow-primary/30">
+<span class="material-icons-round">edit_document</span>
+</div>
+<div class="ml-4">
+<h4 class="text-xl font-bold text-slate-900 dark:text-white">Edit &amp; Update</h4>
+<p class="mt-1 text-slate-600 dark:text-slate-400">Changed your address? Update document metadata directly without rescanning.</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="flex-shrink-0 h-12 w-12 flex items-center justify-center rounded-lg bg-secondary text-white shadow-lg shadow-secondary/30">
+<span class="material-icons-round">delete_forever</span>
+</div>
+<div class="ml-4">
+<h4 class="text-xl font-bold text-slate-900 dark:text-white">Secure Deletion</h4>
+<p class="mt-1 text-slate-600 dark:text-slate-400">When you delete a file, it's gone forever. We use cryptographic shredding to ensure zero recovery.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="relative rounded-2xl bg-surface-dark border border-slate-700 shadow-2xl overflow-hidden aspect-[4/3] p-6">
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-red-500"></div>
+<div class="w-3 h-3 rounded-full bg-amber-500"></div>
+<div class="w-3 h-3 rounded-full bg-green-500"></div>
+</div>
+<div class="h-2 w-24 bg-slate-700 rounded-full"></div>
+</div>
+<div class="flex gap-6">
+<div class="w-1/3 space-y-3 hidden sm:block">
+<div class="h-10 w-full bg-slate-800 rounded-lg animate-pulse"></div>
+<div class="h-10 w-full bg-slate-800/50 rounded-lg"></div>
+<div class="h-10 w-full bg-slate-800/50 rounded-lg"></div>
+</div>
+<div class="flex-1 space-y-4">
+<div class="h-32 w-full bg-slate-800 rounded-xl border border-slate-700 p-4 relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-r from-primary/10 to-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start mb-2">
+<div class="h-4 w-1/3 bg-slate-600 rounded"></div>
+<div class="h-6 w-6 bg-primary/20 rounded-full"></div>
+</div>
+<div class="h-2 w-1/2 bg-slate-700 rounded mb-4"></div>
+<div class="flex gap-2">
+<div class="h-8 w-20 bg-primary rounded flex items-center justify-center text-xs text-white font-bold">Edit</div>
+<div class="h-8 w-20 bg-slate-700 rounded flex items-center justify-center text-xs text-slate-300">Share</div>
+</div>
+</div>
+<div class="h-16 w-full bg-slate-800/50 rounded-xl border border-slate-700/50"></div>
+<div class="h-16 w-full bg-slate-800/50 rounded-xl border border-slate-700/50"></div>
+</div>
+</div>
+<div class="absolute bottom-6 right-6 bg-surface-light dark:bg-slate-800 p-4 rounded-lg shadow-glow border border-primary/30 w-64 transform translate-y-2 animate-bounce transition-transform" style="animation-duration: 3s;">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-icons-round text-amber-500">warning</span>
+<span class="text-sm font-bold text-slate-800 dark:text-white">Passport Expiring!</span>
+</div>
+<p class="text-xs text-slate-500 dark:text-slate-400">Your passport expires in 28 days. Tap to renew or dismiss.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-surface-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+<div class="col-span-2 md:col-span-1">
+<div class="flex items-center gap-2 mb-4">
+<img src="assets/images/logo.png" alt="MindVault Logo" class="h-8 w-8 object-contain">
+<span class="font-bold text-xl"><span class="text-slate-900 dark:text-white">Mind</span><span class="text-gradient">Vault</span></span>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed">
+                        Your secure digital sanctuary. Organize, protect, and access your life's most important information, anytime, anywhere.
+                    </p>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-4">Product</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="index.html">Home</a></li>
+<li><a class="hover:text-primary transition-colors" href="how-it-works.html">How it Works</a></li>
+<li><a class="hover:text-primary transition-colors" href="security.html">Security</a></li>
+<li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-4">Use Cases</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="use-cases.html#identity">Identity</a></li>
+<li><a class="hover:text-primary transition-colors" href="use-cases.html#finance">Finance</a></li>
+<li><a class="hover:text-primary transition-colors" href="use-cases.html#health">Health</a></li>
+<li><a class="hover:text-primary transition-colors" href="use-cases.html#travel">Travel</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-4">Legal</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="privacy-policy.html">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="terms-of-service.html">Terms of Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="security.html">Security</a></li>
+<li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-200 dark:border-slate-800 pt-8">
+<p class="text-slate-500 text-sm text-center md:text-left">
+                    © 2026 ZasyaOnline Private Limited. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        // Check local storage or system preference
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+        } else {
+            htmlElement.classList.remove('dark');
+        }
+        themeToggleBtn.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.theme = 'dark';
+            } else {
+                localStorage.theme = 'light';
+            }
+        });
+    </script>
+
+</body></html>

@@ -1,0 +1,255 @@
+P<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindVault - Privacy Policy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#ffffff",
+                        "background-dark": "#101822",
+                        "text-main": "#111418",
+                        "text-secondary": "#617289",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-white font-display overflow-x-hidden antialiased">
+    <div class="relative flex min-h-screen flex-col">
+        <!-- Header -->
+        <header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-[#f0f2f4] dark:border-gray-800 bg-white dark:bg-background-dark px-10 py-3">
+            <div class="flex items-center gap-4 text-text-main dark:text-white">
+                <img src="assets/images/logo.png" alt="MindVault Logo" class="h-8 w-8 object-contain">
+                <a href="index.html" class="text-lg font-bold leading-tight tracking-[-0.015em]"><span class="text-text-main dark:text-white">Mind</span><span class="text-primary">Vault</span></a>
+            </div>
+            <div class="flex flex-1 justify-end gap-8">
+                <div class="hidden md:flex items-center gap-9">
+                    <a class="text-text-main dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="index.html#features">Features</a>
+                    <a class="text-text-main dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="security.html">Security</a>
+                    <a class="text-text-main dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="contact.html">About</a>
+                </div>
+                <a href="index.html#download" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-blue-600 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+                    <span class="truncate">Download App</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- Main Layout -->
+        <main class="flex-1 flex flex-col items-center">
+            <div class="w-full max-w-[1200px] px-4 md:px-10 py-10">
+                <!-- Page Heading -->
+                <div class="flex flex-col gap-3 pb-10 border-b border-[#f0f2f4] dark:border-gray-800 mb-10">
+                    <h1 class="text-text-main dark:text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Privacy Policy</h1>
+                    <p class="text-text-secondary dark:text-gray-400 text-base font-normal leading-normal">Last updated: January 4, 2026</p>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-12">
+                    <!-- Sidebar Navigation (Table of Contents) -->
+                    <aside class="hidden lg:block w-64 shrink-0">
+                        <div class="sticky top-24 flex flex-col gap-4">
+                            <h3 class="text-text-main dark:text-white text-sm font-bold uppercase tracking-wider text-opacity-50 dark:text-opacity-70 pl-3">Table of Contents</h3>
+                            <nav class="flex flex-col gap-1">
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 text-primary font-medium transition-colors" href="#introduction">
+                                    <span class="text-sm">Introduction</span>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f0f2f4] dark:hover:bg-gray-800 text-text-main dark:text-gray-300 font-medium transition-colors" href="#collection">
+                                    <span class="text-sm">1. Information We Collect</span>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f0f2f4] dark:hover:bg-gray-800 text-text-main dark:text-gray-300 font-medium transition-colors" href="#usage">
+                                    <span class="text-sm">2. How We Use Information</span>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f0f2f4] dark:hover:bg-gray-800 text-text-main dark:text-gray-300 font-medium transition-colors" href="#security">
+                                    <span class="text-sm">3. Data Security</span>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f0f2f4] dark:hover:bg-gray-800 text-text-main dark:text-gray-300 font-medium transition-colors" href="#sharing">
+                                    <span class="text-sm">4. Third-Party Sharing</span>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f0f2f4] dark:hover:bg-gray-800 text-text-main dark:text-gray-300 font-medium transition-colors" href="#rights">
+                                    <span class="text-sm">5. User Rights</span>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f0f2f4] dark:hover:bg-gray-800 text-text-main dark:text-gray-300 font-medium transition-colors" href="#contact">
+                                    <span class="text-sm">6. Contact Us</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </aside>
+
+                    <!-- Content Area -->
+                    <div class="flex-1 max-w-[800px]">
+                        <!-- Introduction -->
+                        <section class="mb-12 scroll-mt-28" id="introduction">
+                            <p class="text-text-main dark:text-gray-200 text-lg leading-relaxed">
+                                At MindVault, we believe that privacy is a fundamental human right. This Privacy Policy outlines our ongoing commitment to protecting the privacy and security of your personal information when you use the MindVault mobile application and related services. We do not sell your data.
+                            </p>
+                        </section>
+
+                        <!-- 1. Information We Collect -->
+                        <section class="mb-12 scroll-mt-28" id="collection">
+                            <h2 class="text-text-main dark:text-white tracking-tight text-[28px] font-bold leading-tight pb-4">1. Information We Collect</h2>
+                            <p class="text-text-main dark:text-gray-300 text-base font-normal leading-7 pb-4">
+                                We collect minimal information necessary to provide you with a secure and seamless experience. This may include:
+                            </p>
+                            <ul class="list-disc pl-5 space-y-2 text-text-main dark:text-gray-300 leading-7">
+                                <li><strong>Device Information:</strong> We may collect information about the device you use to access MindVault, such as the hardware model, operating system version, and unique device identifiers, to ensure compatibility and security optimization.</li>
+                                <li><strong>Usage Logs:</strong> To improve our security protocols, we collect anonymous usage data. This data is aggregated and does not identify individual users.</li>
+                                <li><strong>Account Data:</strong> If you create an account, we collect your email address and an encrypted hash of your password. We do not have access to your raw password.</li>
+                            </ul>
+                        </section>
+
+                        <!-- 2. How We Use Your Information -->
+                        <section class="mb-12 scroll-mt-28" id="usage">
+                            <h2 class="text-text-main dark:text-white tracking-tight text-[28px] font-bold leading-tight pb-4">2. How We Use Your Information</h2>
+                            <p class="text-text-main dark:text-gray-300 text-base font-normal leading-7 pb-4">
+                                The information we collect is used solely for the following purposes:
+                            </p>
+                            <div class="flex flex-col gap-4 mt-2">
+                                <div class="flex gap-4">
+                                    <div class="mt-1 text-primary">
+                                        <span class="material-symbols-outlined">shield_lock</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-text-main dark:text-white">Security Enhancement</h3>
+                                        <p class="text-text-secondary dark:text-gray-400 mt-1">To detect and prevent fraudulent activity and unauthorized access to your vault.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <div class="mt-1 text-primary">
+                                        <span class="material-symbols-outlined">build</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-text-main dark:text-white">Service Improvement</h3>
+                                        <p class="text-text-secondary dark:text-gray-400 mt-1">To analyze crash reports and fix bugs, ensuring the app runs smoothly on your device.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <div class="mt-1 text-primary">
+                                        <span class="material-symbols-outlined">support_agent</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-text-main dark:text-white">Customer Support</h3>
+                                        <p class="text-text-secondary dark:text-gray-400 mt-1">To respond to your inquiries and support requests efficiently.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 3. Data Storage & Security -->
+                        <section class="mb-12 scroll-mt-28" id="security">
+                            <h2 class="text-text-main dark:text-white tracking-tight text-[28px] font-bold leading-tight pb-4">3. Data Storage & Security</h2>
+                            <p class="text-text-main dark:text-gray-300 text-base font-normal leading-7 pb-4">
+                                Your data is your own. MindVault utilizes end-to-end zero-knowledge encryption. This means that your data is encrypted on your device before it ever reaches our servers. We do not have the keys to decrypt your data, and therefore, we cannot access your stored content even if compelled to do so.
+                            </p>
+                            <p class="text-text-main dark:text-gray-300 text-base font-normal leading-7">
+                                We employ industry-standard security measures, including AES-256 encryption and PBKDF2 key derivation, to safeguard your information against unauthorized access, alteration, and destruction.
+                            </p>
+                        </section>
+
+                        <!-- 4. Third-Party Sharing -->
+                        <section class="mb-12 scroll-mt-28" id="sharing">
+                            <h2 class="text-text-main dark:text-white tracking-tight text-[28px] font-bold leading-tight pb-4">4. Third-Party Sharing</h2>
+                            <p class="text-text-main dark:text-gray-300 text-base font-normal leading-7 pb-4">
+                                MindVault does not sell, trade, or rent your personal identification information to others. We do not share your data with third-party advertisers. We may share generic aggregated demographic information not linked to any personal identification information regarding visitors and users with our business partners and trusted affiliates for the purposes outlined above.
+                            </p>
+                        </section>
+
+                        <!-- 5. User Rights -->
+                        <section class="mb-12 scroll-mt-28" id="rights">
+                            <h2 class="text-text-main dark:text-white tracking-tight text-[28px] font-bold leading-tight pb-4">5. User Rights (GDPR & CCPA)</h2>
+                            <p class="text-text-main dark:text-gray-300 text-base font-normal leading-7 pb-4">
+                                Depending on your location, you may have specific rights regarding your personal information, including:
+                            </p>
+                            <ul class="list-disc pl-5 space-y-2 text-text-main dark:text-gray-300 leading-7">
+                                <li>The right to access the personal information we hold about you.</li>
+                                <li>The right to request the correction of inaccurate personal information.</li>
+                                <li>The right to request the deletion of your personal information ("Right to be Forgotten").</li>
+                                <li>The right to object to the processing of your personal information.</li>
+                            </ul>
+                        </section>
+
+                        <!-- 6. Contact Information -->
+                        <section class="mb-12 scroll-mt-28" id="contact">
+                            <h2 class="text-text-main dark:text-white tracking-tight text-[28px] font-bold leading-tight pb-4">6. Contact Us</h2>
+                            <p class="text-text-main dark:text-gray-300 text-base font-normal leading-7 pb-4">
+                                If you have any questions about this Privacy Policy, the practices of this site, or your dealings with this site, please contact us at:
+                            </p>
+                            <div class="p-6 bg-[#f6f7f8] dark:bg-gray-800/50 rounded-xl border border-[#f0f2f4] dark:border-gray-800">
+                                <p class="font-bold text-text-main dark:text-white mb-2">MindVault Privacy Team</p>
+                                <a class="text-primary hover:underline font-medium" href="mailto:privacy@mindvault.zasyaonline.com">privacy@mindvault.zasyaonline.com</a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-white dark:bg-background-dark border-t border-[#f0f2f4] dark:border-gray-800 py-12 px-10">
+            <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between gap-8">
+                <div class="flex flex-col gap-4 max-w-sm">
+                    <div class="flex items-center gap-2 text-text-main dark:text-white">
+                        <img src="assets/images/logo.png" alt="MindVault Logo" class="h-8 w-8 object-contain">
+                        <span class="font-bold text-lg"><span class="text-text-main dark:text-white">Mind</span><span class="text-primary">Vault</span></span>
+                    </div>
+                    <p class="text-text-secondary dark:text-gray-400 text-sm leading-relaxed">
+                        Secure your thoughts, passwords, and digital life with MindVault. The privacy-first vault for your most sensitive data.
+                    </p>
+                </div>
+                <div class="flex gap-16 flex-wrap">
+                    <div class="flex flex-col gap-3">
+                        <h4 class="font-bold text-text-main dark:text-white">Product</h4>
+                        <a class="text-sm text-text-secondary dark:text-gray-400 hover:text-primary" href="index.html#download">Download</a>
+                        <a class="text-sm text-text-secondary dark:text-gray-400 hover:text-primary" href="index.html#features">Features</a>
+                        <a class="text-sm text-text-secondary dark:text-gray-400 hover:text-primary" href="how-it-works.html">How It Works</a>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <h4 class="font-bold text-text-main dark:text-white">Legal</h4>
+                        <a class="text-sm text-text-secondary dark:text-gray-400 hover:text-primary" href="privacy-policy.html">Privacy Policy</a>
+                        <a class="text-sm text-text-secondary dark:text-gray-400 hover:text-primary" href="terms-of-service.html">Terms of Service</a>
+                        <a class="text-sm text-text-secondary dark:text-gray-400 hover:text-primary" href="security.html">Security</a>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <h4 class="font-bold text-text-main dark:text-white">Company</h4>
+                        <a class="text-sm text-text-secondary dark:text-gray-400 hover:text-primary" href="contact.html">About</a>
+                        <a class="text-sm text-text-secondary dark:text-gray-400 hover:text-primary" href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="max-w-[1200px] mx-auto mt-12 pt-8 border-t border-[#f0f2f4] dark:border-gray-800 text-center md:text-left">
+                <p class="text-sm text-text-secondary dark:text-gray-500">
+                    © 2026 ZasyaOnline Private Limited. All rights reserved.
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Dark mode detection
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark')
+        } else {
+            document.documentElement.classList.remove('dark')
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MindVault - Your secure second brain for life. Simply Secure. Smartly Sorted. Store and organize your documents, passwords, and memories with zero-knowledge encryption.">
+    <title>MindVault - Your Second Brain for Life</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#0ea5e9",
+                        secondary: "#10b981",
+                        "primary-dark": "#0284c7",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0f172a",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e293b",
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                    },
+                    backgroundImage: {
+                        'hero-glow': "radial-gradient(circle at center, rgba(14, 165, 233, 0.15) 0%, rgba(16, 185, 129, 0.05) 40%, transparent 70%)",
+                        'hero-glow-dark': "radial-gradient(circle at center, rgba(14, 165, 233, 0.2) 0%, rgba(16, 185, 129, 0.1) 40%, transparent 70%)",
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 font-sans transition-colors duration-300">
+    <header class="fixed w-full top-0 z-50 bg-surface-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                    <img src="assets/images/logo.png" alt="MindVault Logo" class="h-10 w-10 object-contain">
+                    <a href="index.html" class="font-bold text-xl tracking-tight text-slate-900 dark:text-white">Mind<span class="text-secondary">Vault</span></a>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors" href="index.html">Features</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors" href="how-it-works.html">How it Works</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors" href="security.html">Security</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors" href="use-cases.html">Use Cases</a>
+                </nav>
+                <div class="hidden md:flex">
+                    <a class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:bg-slate-800 dark:hover:bg-slate-200 px-5 py-2 rounded-full font-medium transition-colors text-sm" href="#download">
+                        Get the App
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white" type="button" id="mobile-menu-button">
+                        <span class="material-icons-round">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+        <div class="absolute inset-0 bg-hero-glow dark:bg-hero-glow-dark pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="mb-8 flex justify-center">
+                <div class="relative w-32 h-32 md:w-40 md:h-40 rounded-full bg-gradient-to-br from-slate-900 to-slate-800 dark:from-slate-800 dark:to-slate-900 p-1 shadow-2xl shadow-primary/20 float-animation">
+                    <div class="w-full h-full rounded-full bg-background-dark flex items-center justify-center overflow-hidden relative">
+                        <img alt="Abstract glowing brain neural network" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-overlay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUG0xxVtenSFwid9qjc5wvPad2HFQ1EHn20xLoA7Efefeh0_FhjVAb7Dy0qhBNNUCGg-PxmnJc63Y-IPtPw4bQNdi2l-CKWSiKo43mb1d8X2QEjrGDg47QPN-_3077Y3F0_PH5aLEC6B9V0s549I1ASTga8Wo1TN6VOdwkJ8HFb1HHttaKzdk-xxpJyOwDPr_72bb-l2Ig3LP_NzP2otdhArsbViTn3XIIxarEoy6A-yPPmyvNxyV_x1a0X2btQP9DG2tH1BTQRDU"/>
+                        <span class="material-icons-round text-primary text-6xl relative z-10 drop-shadow-[0_0_15px_rgba(14,165,233,0.8)]">lock_person</span>
+                    </div>
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-6">
+                Your Second Brain <br class="hidden md:block"/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-blue-400 to-secondary">for Life.</span>
+            </h1>
+            <p class="text-xl md:text-2xl font-semibold text-secondary mt-4">
+                Simply Secure. Smartly Sorted.
+            </p>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-slate-600 dark:text-slate-400">
+                Securely store your thoughts, memories, passwords, and creative sparks in an encrypted vault that only you hold the key to.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <button class="flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-medium rounded-xl text-white bg-slate-900 dark:bg-white dark:text-slate-900 hover:bg-slate-800 dark:hover:bg-slate-200 shadow-lg transition-transform hover:-translate-y-0.5">
+                    <span class="material-icons-round mr-2">apple</span>
+                    App Store
+                </button>
+                <button class="flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-medium rounded-xl text-white bg-slate-900 dark:bg-white dark:text-slate-900 hover:bg-slate-800 dark:hover:bg-slate-200 shadow-lg transition-transform hover:-translate-y-0.5">
+                    <span class="material-icons-round mr-2">android</span>
+                    Google Play
+                </button>
+            </div>
+            <div class="mt-12 flex items-center justify-center space-x-2 text-sm text-slate-500 dark:text-slate-400">
+                <div class="flex -space-x-2">
+                    <img alt="User avatar" class="inline-block h-8 w-8 rounded-full ring-2 ring-white dark:ring-background-dark" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjZC7eIGJHjMBbrTADw3ocOKifJuLkMkUQOVyGamtoBZNLjJc6Z9_s_pk-SGz2eAfmw-eP-_O95j1lqobch7S1HpSxUMr56i69gJBNujjVnn1FuNaS9K-DUgjTdCrb5nXHBEAonDmj1toAfclK2p2htm7_j1wm-YJ0t3bjfNGNmCmGp1xJ1fv49BVcrjVFLOfxzt-UP1BKPEgeuyjD3MTVAIcVu__AmKmRbflPUlUm-fWIWep9uij5WfiISP9rG7ed_ntr-rN6YHk"/>
+                    <img alt="User avatar" class="inline-block h-8 w-8 rounded-full ring-2 ring-white dark:ring-background-dark" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu6svS5JAH6v4iVGs7Nazfq9VsZ__a9f7pUa6IRshxfaTVskoAJK0c_VPSrt2XtkRsZf3HvJa8NNrtJXVkF6kQPlCytH1axNb3lXHPsIqJ1CbWlV0nabZ50Ph0gSM5zvFZnQeMSjjV_1KKiInKNtLOQiMxpaSBng5GRUnd-0W6FRmjJcqntwowddxbCoQJvVEELVCuL2zmrFxoIvf8Lj04r8rVHkwVC453c1pXvCZWR9A_3I705YWRNkDNiyJDdV5Zi2q2DJOzimw"/>
+                    <img alt="User avatar" class="inline-block h-8 w-8 rounded-full ring-2 ring-white dark:ring-background-dark" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh31YFZFligPrZsX6mHHwss7BNBvFueopQd7q5iWCsZqLVnEhmoxyBX3_yD-I0ilRcrfEQwZ9-sD8KsRRS4jjosxUQIPvOHNNiISB-mMlVp-w4sJbGUDhRWKJ1LcAbzNPwlL8bJGzeRifEdSkOl8IpTpt-ZT1znbuNxUjjeSdVGnvT9W-ENaH1WNLcZtpiHraomoGMh_cBcXTciIeJFqlJJfpFkyON0v9EA_LlFCYaw2QLYqHW7RZELmdQ04trI3dbBhMz3_ls3Ng"/>
+                </div>
+                <span>Trusted by 50,000+ thinkers worldwide.</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-surface-light dark:bg-surface-dark border-y border-slate-200 dark:border-slate-800" id="features">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Your brain wasn't built to remember everything.</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <span class="flex items-center justify-center h-10 w-10 rounded-lg bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400">
+                                    <span class="material-icons-round">sentiment_dissatisfied</span>
+                                </span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-medium text-slate-900 dark:text-white">Cognitive Overload</h3>
+                                <p class="mt-1 text-slate-600 dark:text-slate-400">Trying to hold too much information leads to stress and forgotten details.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <span class="flex items-center justify-center h-10 w-10 rounded-lg bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400">
+                                    <span class="material-icons-round">no_encryption</span>
+                                </span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-medium text-slate-900 dark:text-white">Scattered & Insecure</h3>
+                                <p class="mt-1 text-slate-600 dark:text-slate-400">Notes in one app, passwords in another, and private thoughts exposed in the cloud.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <span class="flex items-center justify-center h-10 w-10 rounded-lg bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400">
+                                    <span class="material-icons-round">search_off</span>
+                                </span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-medium text-slate-900 dark:text-white">Hard to Retrieve</h3>
+                                <p class="mt-1 text-slate-600 dark:text-slate-400">Finding that one brilliant idea from 3 months ago is impossible when you need it.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative h-96 rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-700">
+                    <img alt="Person overwhelmed with notes and devices" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLUO-UpainAPxUpSx7VqsDikKgRwWLBzObbjor5kf1vAWTXDTBwaqH3fI_b0RWEzpbPJf5hzglZ5_pxk0ethssUO6BocamKPUzLvKOxwsT6E3hUvn7vDv_OAiLhP2xGXkXh5MqDF-OEdUiEWeNmCVXeqzNcJsdNoILuoyAxrqtopfrw6a2jvSLpqrLuKEzxK-AZYKjZElDIJh6_dLAogOzxU7n8RAT-rIzbg5_DYY3N-dy689QWA1_nG0NSDoHxjcp5klAelmMFs0"/>
+                    <div class="absolute inset-0 bg-slate-900/40 flex items-center justify-center">
+                        <div class="bg-surface-light dark:bg-surface-dark px-6 py-4 rounded-xl shadow-lg max-w-xs text-center">
+                            <p class="font-semibold text-slate-800 dark:text-slate-200">"Where did I save that password?"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-background-light dark:bg-background-dark" id="how-it-works">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-primary font-semibold tracking-wider uppercase text-sm">Workflow</span>
+                <h2 class="mt-2 text-3xl font-bold text-slate-900 dark:text-white">How MindVault Works</h2>
+                <p class="mt-4 text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">From chaos to clarity in five simple steps.</p>
+            </div>
+            <div class="relative">
+                <div class="hidden lg:block absolute top-12 left-0 w-full h-0.5 bg-slate-200 dark:bg-slate-700 -z-10"></div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-surface-light dark:bg-surface-dark border-4 border-white dark:border-slate-800 shadow-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-icons-round text-3xl text-primary">add_circle</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">1. Capture</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 px-2">Instantly jot down notes, voice memos, or images on the go.</p>
+                    </div>
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-surface-light dark:bg-surface-dark border-4 border-white dark:border-slate-800 shadow-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-icons-round text-3xl text-secondary">category</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">2. Organize</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 px-2">AI automatically tags and categorizes your entries for you.</p>
+                    </div>
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-surface-light dark:bg-surface-dark border-4 border-white dark:border-slate-800 shadow-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-icons-round text-3xl text-primary">lock</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">3. Encrypt</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 px-2">Data is encrypted locally. Only you have the Master Key.</p>
+                    </div>
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-surface-light dark:bg-surface-dark border-4 border-white dark:border-slate-800 shadow-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-icons-round text-3xl text-secondary">sync</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">4. Sync</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 px-2">Securely sync across all your devices without compromising privacy.</p>
+                    </div>
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-surface-light dark:bg-surface-dark border-4 border-white dark:border-slate-800 shadow-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-icons-round text-3xl text-primary">psychology_alt</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">5. Recall</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 px-2">Use powerful search or AI chat to retrieve anything instantly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-surface-light dark:bg-surface-dark" id="security">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-background-light dark:bg-background-dark border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                        <span class="material-icons-round text-primary text-2xl">shield</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Zero-Knowledge Architecture</h3>
+                    <p class="text-slate-600 dark:text-slate-400">We don't know what you store. Your data is encrypted on your device before it ever touches our servers.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-background-light dark:bg-background-dark border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <span class="material-icons-round text-secondary text-2xl">fingerprint</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Biometric Access</h3>
+                    <p class="text-slate-600 dark:text-slate-400">Unlock your vault instantly with FaceID or TouchID. Quick access for you, impossible for others.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-background-light dark:bg-background-dark border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                        <span class="material-icons-round text-primary text-2xl">cloud_off</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Offline First</h3>
+                    <p class="text-slate-600 dark:text-slate-400">No internet? No problem. MindVault works perfectly offline and syncs when you reconnect.</p>
+                </div>
+            </div>
+            <div class="mt-16 text-center">
+                <p class="text-sm font-semibold uppercase tracking-widest text-slate-500 mb-6">Audited & Verified By</p>
+                <div class="flex flex-wrap justify-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="flex items-center space-x-2">
+                        <span class="material-icons-round text-2xl">security</span>
+                        <span class="font-bold text-xl">CyberSafe</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span class="material-icons-round text-2xl">verified_user</span>
+                        <span class="font-bold text-xl">AuditCorp</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span class="material-icons-round text-2xl">gpp_good</span>
+                        <span class="font-bold text-xl">PrivacyGuard</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20" id="download">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative bg-gradient-to-r from-primary to-secondary rounded-3xl p-10 md:p-16 overflow-hidden shadow-2xl text-center">
+                <div class="absolute top-0 left-0 w-full h-full opacity-20">
+                    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"></path>
+                            </pattern>
+                        </defs>
+                        <rect width="100%" height="100%" fill="url(#grid)"></rect>
+                    </svg>
+                </div>
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Ready to upgrade your brain?</h2>
+                    <p class="text-blue-50 text-lg md:text-xl mb-10 max-w-2xl mx-auto">Join the community of thinkers who have reclaimed their mental space. Download MindVault for free today.</p>
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <button class="flex items-center justify-center px-8 py-4 bg-white text-primary font-bold rounded-xl shadow-lg hover:bg-slate-50 transition-colors">
+                            <span class="material-icons-round mr-2">apple</span>
+                            Download for iOS
+                        </button>
+                        <button class="flex items-center justify-center px-8 py-4 bg-slate-900/30 text-white border border-white/30 backdrop-blur-sm font-bold rounded-xl hover:bg-slate-900/50 transition-colors">
+                            <span class="material-icons-round mr-2">android</span>
+                            Download for Android
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-background-light dark:bg-background-dark pt-16 pb-8 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4">
+                        <img src="assets/images/logo.png" alt="MindVault Logo" class="h-8 w-8 object-contain">
+                        <span class="font-bold text-lg"><span class="text-slate-900 dark:text-white">Mind</span><span class="text-secondary">Vault</span></span>
+                    </div>
+                    <p class="text-slate-500 text-sm mb-4">Simply Secure. Smartly Sorted.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-slate-900 dark:text-white mb-4">Product</h4>
+                    <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="#features">Features</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#security">Security</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#download">Download</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-slate-900 dark:text-white mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="contact.html">About Us</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-slate-900 dark:text-white mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="account-deletion.html">Account Deletion</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-200 dark:border-slate-800 pt-8">
+                <p class="text-slate-500 text-sm text-center md:text-left">© 2026 ZasyaOnline Private Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Check local storage or system preference for dark mode
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark')
+        } else {
+            document.documentElement.classList.remove('dark')
+        }
+
+        // Mobile menu toggle
+        const menuButton = document.getElementById('mobile-menu-button');
+        if (menuButton) {
+            menuButton.addEventListener('click', function() {
+                alert('Mobile menu functionality to be implemented');
+            });
+        }
+    </script>
+</body>
+</html>
