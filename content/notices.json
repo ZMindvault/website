@@ -1,0 +1,75 @@
+{
+  "source": {
+    "repo": "ZMindvault/mindvault-ios",
+    "path": "Packages/Onboarding/Sources/Onboarding/Notices.swift",
+    "commit": "4d54ce65a3c0c1391bf3a3e096df17bf8c447c30"
+  },
+  "notices": [
+    {
+      "kind": "account",
+      "language": "en",
+      "version": "account-en-0.9.1",
+      "title": "Before you sign up",
+      "paragraphs": [
+        "MindVault keeps your documents encrypted on this phone. Zasya cannot read them.",
+        "What we collect to run your account: your phone number or email, the devices you sign in on, and your purchases.",
+        "Why: to sign you in, keep your account secure, and provide what you pay for.",
+        "Who processes it: Zasya, on servers in Mumbai, India. Sign-in codes are sent by Zasya Relay. Encrypted backups of our servers are kept in AWS Mumbai, India. Purchases go through Apple.",
+        "Reading Hindi and Marathi documents: this uses Google ML Kit on this phone. Your documents and their text stay on the phone, but ML Kit sends Google usage details (your device and app, an app install ID and performance figures), which may be processed outside India.",
+        "Your rights: you can see the account data we hold, correct it, download it, withdraw any consent, and delete your account in the app at any time.",
+        "Questions or complaints: our grievance officer replies within 24 hours and resolves within 15 days. Contact details will be shown here before launch."
+      ]
+    },
+    {
+      "kind": "account",
+      "language": "hi",
+      "version": "account-hi-0.9.1",
+      "title": "साइन अप करने से पहले",
+      "paragraphs": [
+        "MindVault आपके दस्तावेज़ इस फ़ोन पर एन्क्रिप्ट करके रखता है। Zasya उन्हें नहीं पढ़ सकता।",
+        "आपका खाता चलाने के लिए हम क्या लेते हैं: आपका फ़ोन नंबर या ईमेल, जिन डिवाइस पर आप साइन इन करते हैं, और आपकी ख़रीदारी।",
+        "क्यों: आपको साइन इन कराने, आपका खाता सुरक्षित रखने, और जिसके लिए आप भुगतान करते हैं वह देने के लिए।",
+        "इसे कौन प्रोसेस करता है: Zasya, मुंबई, भारत के सर्वरों पर। साइन-इन कोड Zasya Relay भेजता है। हमारे सर्वरों का एन्क्रिप्टेड बैकअप AWS मुंबई, भारत में रखा जाता है। ख़रीदारी Apple के ज़रिए होती है।",
+        "हिंदी और मराठी दस्तावेज़ पढ़ना: इसके लिए इस फ़ोन पर Google ML Kit का उपयोग होता है। आपके दस्तावेज़ और उनका टेक्स्ट फ़ोन पर ही रहते हैं, लेकिन ML Kit Google को उपयोग की जानकारी भेजता है (आपका डिवाइस और ऐप, ऐप इंस्टॉल ID और परफ़ॉर्मेंस आँकड़े), जिसे भारत के बाहर प्रोसेस किया जा सकता है।",
+        "आपके अधिकार: हमारे पास आपके खाते का जो डेटा है उसे आप देख, सुधार और डाउनलोड कर सकते हैं, कोई भी सहमति वापस ले सकते हैं, और ऐप में कभी भी अपना खाता हटा सकते हैं।",
+        "प्रश्न या शिकायत: हमारे शिकायत अधिकारी 24 घंटे में जवाब देते हैं और 15 दिनों में समाधान करते हैं। संपर्क विवरण लॉन्च से पहले यहाँ दिखाया जाएगा।"
+      ]
+    },
+    {
+      "kind": "sync",
+      "language": "en",
+      "version": "sync-en-1.0",
+      "title": "Sync",
+      "paragraphs": [
+        "Turn on sync to back up your vault and use it on your other devices. Your documents are encrypted on this phone before they are sent; Zasya stores only encrypted data on servers in India and cannot read it. Zasya can see how much you store and when you sync. You can turn sync off at any time, and choose to delete your server copy. Turning sync on does not send anything to any AI service."
+      ]
+    },
+    {
+      "kind": "sync",
+      "language": "hi",
+      "version": "sync-hi-1.0",
+      "title": "सिंक",
+      "paragraphs": [
+        "अपने वॉल्ट का बैकअप लेने और उसे अपने दूसरे डिवाइस पर इस्तेमाल करने के लिए सिंक चालू करें। भेजे जाने से पहले आपके दस्तावेज़ इसी फ़ोन पर एन्क्रिप्ट हो जाते हैं; Zasya भारत के सर्वरों पर केवल एन्क्रिप्टेड डेटा रखता है और उसे पढ़ नहीं सकता। Zasya यह देख सकता है कि आप कितना डेटा रखते हैं और कब सिंक करते हैं। आप कभी भी सिंक बंद कर सकते हैं और सर्वर पर रखी कॉपी हटाने का विकल्प चुन सकते हैं। सिंक चालू करने से किसी भी AI सेवा को कुछ नहीं भेजा जाता।"
+      ]
+    },
+    {
+      "kind": "crash",
+      "language": "en",
+      "version": "crash-en-1.0",
+      "title": "Crash reports",
+      "paragraphs": [
+        "Send crash and performance reports to help fix problems. Reports never include document content, names or numbers from your documents."
+      ]
+    },
+    {
+      "kind": "crash",
+      "language": "hi",
+      "version": "crash-hi-1.0",
+      "title": "क्रैश रिपोर्ट",
+      "paragraphs": [
+        "समस्याएँ ठीक करने में मदद के लिए क्रैश और परफ़ॉर्मेंस रिपोर्ट भेजें। रिपोर्ट में कभी भी दस्तावेज़ की सामग्री, या आपके दस्तावेज़ों के नाम या नंबर शामिल नहीं होते।"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "_note": "Response headers the live site must send. Cloudflare sets them in production (see deploy/README.md); the local server sends the same ones so every test runs under the production CSP.",
+  "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; frame-ancestors 'none'",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "Referrer-Policy": "no-referrer",
+  "X-Content-Type-Options": "nosniff"
+}

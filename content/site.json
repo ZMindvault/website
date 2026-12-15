@@ -1,0 +1,17 @@
+{
+  "origin": "https://mindvault.zasyaonline.com",
+  "company": "ZasyaOnline Private Limited",
+  "address": "Chennai, Tamil Nadu, India",
+  "supportEmail": "support@mindvault.zasyaonline.com",
+  "grievanceOfficer": {
+    "name": null,
+    "email": null,
+    "_note": "Founder names the officer before launch (SPEC-14 G3, Jira MIN-109). Until then the grievance page says so and `make launch-check` fails."
+  },
+  "terms": {
+    "status": "draft",
+    "_note": "Terms are a plain-language draft until counsel reviews them (MIN-59). Set to \"final\" after review."
+  },
+  "appStoreUrl": null,
+  "deletionLabels": ["Settings", "Account", "Delete account"]
+}
