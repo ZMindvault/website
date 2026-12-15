@@ -1,0 +1,19 @@
+{
+  "name": "mindvault-website",
+  "private": true,
+  "description": "Static MindVault website. Node is a dev-only toolchain (SPEC-15 D15-2); only dist/ ships.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "playwright test",
+    "notices": "node scripts/export-notices.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}

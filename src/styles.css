@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@source "./";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", sans-serif;
+  --color-ink: #0b1626;
+  --color-navy: #0a1a33;
+  --color-brand: #135ea3;
+  --color-brand-dark: #0e4a82;
+  --color-vault: #0f7a5c;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-white text-slate-800 font-sans antialiased; }
+  a { @apply text-brand-dark underline underline-offset-2 hover:text-brand; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand; }
+  h1, h2, h3 { @apply text-ink font-semibold tracking-tight; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto max-w-5xl px-5 sm:px-8; }
+  .prose-page { @apply mx-auto max-w-3xl px-5 sm:px-8 py-12 sm:py-16; }
+  .prose-page h1 { @apply text-3xl sm:text-4xl mb-4; }
+  .prose-page h2 { @apply text-xl sm:text-2xl mt-10 mb-3; }
+  .prose-page h3 { @apply text-lg mt-6 mb-2; }
+  .prose-page p, .prose-page li { @apply leading-7 text-slate-700; }
+  .prose-page p { @apply my-3; }
+  .prose-page ul { @apply list-disc pl-6 my-3 space-y-1; }
+  .prose-page ol { @apply list-decimal pl-6 my-3 space-y-2; }
+  .lead { @apply text-lg text-slate-600; }
+  .notice-box { @apply rounded-xl border border-amber-300 bg-amber-50 p-4 text-amber-900 my-6; }
+  .info-box { @apply rounded-xl border border-sky-200 bg-sky-50 p-4 text-sky-950 my-6; }
+  .card { @apply rounded-2xl border border-slate-200 bg-white p-6 shadow-sm; }
+  .btn { @apply inline-block rounded-full bg-brand px-5 py-2.5 font-medium text-white no-underline hover:bg-brand-dark hover:no-underline; }
+  .nav-link { @apply text-slate-700 no-underline hover:text-brand-dark hover:no-underline font-medium; }
+  .meta { @apply text-sm text-slate-500; }
+  kbd, .label { @apply rounded-md border border-slate-300 bg-slate-50 px-1.5 py-0.5 font-medium text-ink text-[0.95em]; }
+}

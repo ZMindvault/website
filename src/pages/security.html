@@ -1,0 +1,54 @@
+<!--{"path": "/security/", "title": "Security and privacy", "description": "How MindVault protects your documents: encryption on the phone, keys in the Secure Enclave, zero-knowledge sync in India and no AI service that sees your documents."}-->
+<div class="prose-page">
+  <h1>Security and privacy</h1>
+  <p class="lead">MindVault is built so that your documents stay readable only by you, even to us.</p>
+
+  <section data-source="ADR-002">
+    <h2>Encrypted on your phone</h2>
+    <ul>
+      <li>Your vault is encrypted on the iPhone with AES-256-GCM. The database itself is encrypted too.</li>
+      <li>The vault key is protected by the iPhone's Secure Enclave and opens only after Face ID or your passcode.</li>
+      <li>Your one-time sign-in code never unlocks your documents. Signing in to your account and opening your vault are separate.</li>
+      <li>Your recovery key is shown only to you. We do not keep a copy.</li>
+      <li>If something is wrong with a key or a file, MindVault refuses to open it rather than guess.</li>
+    </ul>
+  </section>
+
+  <section data-source="ADR-004">
+    <h2>Sync that we cannot read</h2>
+    <ul>
+      <li>Sync is optional and off until you turn it on.</li>
+      <li>Changes are encrypted on your phone before they are sent. Our servers in Mumbai, India store only encrypted data and the keys never leave your devices.</li>
+      <li>What our servers can see: your phone number or email, your devices, your purchases, how much you store and when you sync. They cannot see your documents, their names or their contents.</li>
+      <li>You can turn sync off at any time and choose to delete the server copy.</li>
+    </ul>
+  </section>
+
+  <section data-source="ADR-005">
+    <h2>No AI service sees your documents</h2>
+    <ul>
+      <li>Reading, sorting and reminders work on the phone.</li>
+      <li>MindVault does not send documents or their text to any AI service. Turning on sync does not change that.</li>
+      <li>If we ever offer an optional cloud feature, it will need its own separate permission from you, and it will be off by default.</li>
+    </ul>
+  </section>
+
+  <section data-source="ADR-006">
+    <h2>On a shared phone</h2>
+    <ul>
+      <li>The app locks itself, and the widget and notifications show only generic text such as "2 reminders this week".</li>
+      <li>Files shared into MindVault from other apps are encrypted as soon as they arrive.</li>
+    </ul>
+  </section>
+
+  <section data-source="ADR-007">
+    <h2>Your data, your choice</h2>
+    <ul>
+      <li>Deleted documents stay in Trash for 30 days and are then destroyed by destroying their keys.</li>
+      <li>You can make an encrypted backup, export a plain copy of a document, see the account data we hold, and delete your account from the app.</li>
+    </ul>
+  </section>
+
+  <h2>Reporting a security problem</h2>
+  <p>If you think you have found a security problem in MindVault, email <a href="mailto:{{supportEmail}}?subject=Security">{{supportEmail}}</a> with the word "Security" in the subject. Please do not include anyone's personal documents.</p>
+</div>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="{{canonical}}">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v={{cssHash}}">
+</head>
+<body class="min-h-screen flex flex-col">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2">{{skipLabel}}</a>
+<header class="border-b border-slate-200 bg-white/95">
+  <div class="container-page flex h-16 items-center justify-between">
+    <a href="/" class="flex items-center gap-2 no-underline hover:no-underline" aria-label="MindVault home">
+      <img src="/assets/logo-128.png" alt="" width="36" height="36" class="h-9 w-9 rounded-lg">
+      <span class="text-lg font-semibold text-ink">Mind<span class="text-vault">Vault</span></span>
+    </a>
+    <nav aria-label="Main" class="hidden md:flex items-center gap-7">
+{{navLinks}}
+    </nav>
+    <details class="md:hidden relative" data-testid="mobile-nav">
+      <summary class="list-none cursor-pointer rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-ink">Menu</summary>
+      <nav aria-label="Main" class="absolute right-0 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-3 shadow-lg flex flex-col gap-3">
+{{navLinks}}
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main" class="flex-1">
+{{content}}
+</main>
+<footer class="border-t border-slate-200 bg-slate-50">
+  <div class="container-page py-10 text-sm text-slate-600">
+    <nav aria-label="Footer" class="flex flex-wrap gap-x-6 gap-y-2">
+      <a href="/privacy/">Privacy notice</a>
+      <a href="/hi/privacy/" hreflang="hi" lang="hi">गोपनीयता सूचना</a>
+      <a href="/terms/">Terms</a>
+      <a href="/grievance/">Grievance officer</a>
+      <a href="/account-deletion/">Delete your account</a>
+      <a href="/support/">Support</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <p class="mt-6">MindVault is made by {{company}}, {{address}}.</p>
+  </div>
+</footer>
+</body>
+</html>
